@@ -5,6 +5,8 @@ Descrição: Executa a simulação NaSch de forma puramente sequencial
 e mede o tempo total de execução.
 """
 
+# 1000 200 500
+
 import numpy as np
 import time
 import modelo_nagel  # Importa o nosso arquivo de regras!
@@ -12,7 +14,7 @@ import modelo_nagel  # Importa o nosso arquivo de regras!
 # --- Parâmetros do Experimento ---
 # (Você deve variar estes valores para os seus testes)
 ROAD_LENGTH = 1000   # Comprimento da estrada (células)
-NUM_CARS = 200       # Número de carros
+NUM_CARS = 300       # Número de carros
 NUM_STEPS = 500      # Número de iterações (passos de tempo)
 
 # --- Parâmetros do Modelo ---
@@ -58,7 +60,5 @@ def run_simulation():
 
 # --- Ponto de Entrada do Script ---
 if __name__ == "__main__":
-    # Instalações necessárias (execute no terminal):
-    # pip install numpy
     
     run_simulation()
